@@ -5337,3 +5337,5 @@ UNIQUE constraint failed: Indexers.Name
 2026-07-22 22:01:47.6|Info|RssSyncService|Starting RSS Sync
 2026-07-22 22:01:56.8|Info|DownloadDecisionMaker|Processing 168 releases
 2026-07-22 22:01:57.4|Info|RssSyncService|RSS Sync Completed. Reports found: 168, Reports grabbed: 0
+2026-07-22 22:14:19.0|Info|Microsoft.Hosting.Lifetime|Application is shutting down...
+2026-07-22 22:14:24.0|Info|ConsoleApp|Exiting main.

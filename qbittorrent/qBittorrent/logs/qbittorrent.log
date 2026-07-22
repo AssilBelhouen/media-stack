@@ -23,3 +23,7 @@
 (I) 2026-07-22T21:46:11 - Successfully updated IP geolocation database.
 (N) 2026-07-22T21:47:19 - WebAPI login success. IP: ::ffff:192.168.1.4
 (N) 2026-07-22T21:47:38 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2026-07-22T22:14:19 - qBittorrent termination initiated
+(N) 2026-07-22T22:14:19 - Saving resume data completed.
+(N) 2026-07-22T22:14:19 - BitTorrent session successfully finished.
+(N) 2026-07-22T22:14:19 - qBittorrent is now ready to exit

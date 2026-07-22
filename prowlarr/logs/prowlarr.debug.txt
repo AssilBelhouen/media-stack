@@ -1127,3 +1127,5 @@ FeedUrl: https://eztvx.to/home
 2026-07-22 22:02:12.6|Debug|Api|[GET] /api/v1/command: 200.OK (0 ms)
 2026-07-22 22:07:12.6|Debug|Api|[GET] /api/v1/command: 200.OK (0 ms)
 2026-07-22 22:12:12.6|Debug|Api|[GET] /api/v1/command: 200.OK (0 ms)
+2026-07-22 22:14:19.0|Info|Microsoft.Hosting.Lifetime|Application is shutting down...
+2026-07-22 22:14:19.1|Info|ConsoleApp|Exiting main.

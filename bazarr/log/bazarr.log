@@ -9,3 +9,4 @@
 2026-07-22 22:05:13|INFO    |root                            |BAZARR SignalR client for Radarr is connected and waiting for events.|
 2026-07-22 22:06:02|INFO    |root                            |BAZARR trying to connect to Sonarr SignalR feed...|
 2026-07-22 22:06:02|INFO    |root                            |BAZARR SignalR client for Sonarr is connected and waiting for events.|
+2026-07-22 22:14:19|ERROR   |root                            |BAZARR SignalR client for Radarr connection as been lost. Trying to reconnect...|

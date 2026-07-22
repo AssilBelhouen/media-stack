@@ -548,3 +548,10 @@ PRAGMA temp_store=2;
 [2026-07-22 22:09:47.035 +08:00] [INF] [65] Emby.Server.Implementations.Session.SessionManager: Current/Max sessions for user "default": 1/0
 [2026-07-22 22:09:47.036 +08:00] [INF] [65] Emby.Server.Implementations.Session.SessionManager: Creating new access token for user ed3ad1d8-226b-4c0d-a9e0-77a0032d6254
 [2026-07-22 22:12:53.595 +08:00] [INF] [56] Emby.Server.Implementations.Session.SessionWebSocketListener: Sending ForceKeepAlive message to 1 inactive WebSockets.
+[2026-07-22 22:14:19.012 +08:00] [INF] [4] Emby.Server.Implementations.Session.SessionManager: Sending shutdown notifications
+[2026-07-22 22:14:19.065 +08:00] [INF] [54] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "192.168.1.4" closed
+[2026-07-22 22:14:19.085 +08:00] [INF] [19] Main: Running query planner optimizations in the database... This might take a while
+[2026-07-22 22:14:19.154 +08:00] [INF] [19] Emby.Server.Implementations.ApplicationHost: Disposing "CoreAppHost"
+[2026-07-22 22:14:19.154 +08:00] [INF] [19] Emby.Server.Implementations.ApplicationHost: Disposing "MusicBrainzArtistProvider"
+[2026-07-22 22:14:19.154 +08:00] [INF] [19] Emby.Server.Implementations.ApplicationHost: Disposing "MusicBrainzAlbumProvider"
+[2026-07-22 22:14:19.154 +08:00] [INF] [19] Emby.Server.Implementations.ApplicationHost: Disposing "PluginManager"
