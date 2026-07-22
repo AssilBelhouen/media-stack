@@ -1,0 +1,9 @@
+media/**
+
+!media/downloads/
+!media/Movies/
+!media/tv/
+
+!media/downloads/.gitkeep
+!media/Movies/.gitkeep
+!media/tv/.gitkeep
