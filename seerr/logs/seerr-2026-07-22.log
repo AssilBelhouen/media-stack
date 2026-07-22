@@ -1,0 +1,60 @@
+2026-07-22T13:46:48.749Z [info]: Commit Tag: 703faf95f454ffecae99a5e86ea761b3b524c6df 
+2026-07-22T13:46:49.155Z [info]: Starting Seerr version 3.3.0 
+2026-07-22T13:46:51.398Z [debug][Settings Migrator]: Checking migration '0001_migrate_hostname.js'... 
+2026-07-22T13:46:51.400Z [debug][Settings Migrator]: Checking migration '0002_migrate_apitokens.js'... 
+2026-07-22T13:46:51.401Z [debug][Settings Migrator]: Checking migration '0003_emby_media_server_type.js'... 
+2026-07-22T13:46:51.402Z [debug][Settings Migrator]: Checking migration '0004_migrate_region_setting.js'... 
+2026-07-22T13:46:51.402Z [debug][Settings Migrator]: Checking migration '0005_migrate_network_settings.js'... 
+2026-07-22T13:46:51.403Z [debug][Settings Migrator]: Checking migration '0006_remove_lunasea.js'... 
+2026-07-22T13:46:51.404Z [debug][Settings Migrator]: Checking migration '0007_migrate_arr_tags.js'... 
+2026-07-22T13:46:51.409Z [debug][Settings Migrator]: Migration '0007_migrate_arr_tags.js' has been applied. 
+2026-07-22T13:46:51.410Z [debug][Settings Migrator]: Checking migration '0008_migrate_blacklist_to_blocklist.js'... 
+2026-07-22T13:46:51.410Z [debug][Settings Migrator]: Migration '0008_migrate_blacklist_to_blocklist.js' has been applied. 
+2026-07-22T13:46:51.418Z [info][Notifications]: Registered notification agents 
+2026-07-22T13:46:51.420Z [info][Server]: Skipping starting the scheduled jobs as we have no Plex/Jellyfin/Emby servers setup yet 
+2026-07-22T13:46:51.422Z [info][Discover Slider]: Creating built-in discovery slider {"slider":{"type":1,"enabled":true,"isBuiltIn":true,"order":0}}
+2026-07-22T13:46:51.433Z [info][Discover Slider]: Creating built-in discovery slider {"slider":{"type":2,"enabled":true,"isBuiltIn":true,"order":1}}
+2026-07-22T13:46:51.437Z [info][Discover Slider]: Creating built-in discovery slider {"slider":{"type":3,"enabled":true,"isBuiltIn":true,"order":2}}
+2026-07-22T13:46:51.441Z [info][Discover Slider]: Creating built-in discovery slider {"slider":{"type":4,"enabled":true,"isBuiltIn":true,"order":3}}
+2026-07-22T13:46:51.445Z [info][Discover Slider]: Creating built-in discovery slider {"slider":{"type":5,"enabled":true,"isBuiltIn":true,"order":4}}
+2026-07-22T13:46:51.448Z [info][Discover Slider]: Creating built-in discovery slider {"slider":{"type":6,"enabled":true,"isBuiltIn":true,"order":5}}
+2026-07-22T13:46:51.451Z [info][Discover Slider]: Creating built-in discovery slider {"slider":{"type":7,"enabled":true,"isBuiltIn":true,"order":6}}
+2026-07-22T13:46:51.454Z [info][Discover Slider]: Creating built-in discovery slider {"slider":{"type":8,"enabled":true,"isBuiltIn":true,"order":7}}
+2026-07-22T13:46:51.458Z [info][Discover Slider]: Creating built-in discovery slider {"slider":{"type":9,"enabled":true,"isBuiltIn":true,"order":8}}
+2026-07-22T13:46:51.463Z [info][Discover Slider]: Creating built-in discovery slider {"slider":{"type":10,"enabled":true,"isBuiltIn":true,"order":9}}
+2026-07-22T13:46:51.466Z [info][Discover Slider]: Creating built-in discovery slider {"slider":{"type":11,"enabled":true,"isBuiltIn":true,"order":10}}
+2026-07-22T13:46:51.469Z [info][Discover Slider]: Creating built-in discovery slider {"slider":{"type":12,"enabled":true,"isBuiltIn":true,"order":11}}
+2026-07-22T13:46:51.534Z [info][Server]: Server ready on port 5055 
+2026-07-22T13:46:59.417Z [info]: Commit Tag: 703faf95f454ffecae99a5e86ea761b3b524c6df 
+2026-07-22T13:46:59.711Z [info]: Starting Seerr version 3.3.0 
+2026-07-22T13:47:01.199Z [debug][Settings Migrator]: Checking migration '0001_migrate_hostname.js'... 
+2026-07-22T13:47:01.201Z [debug][Settings Migrator]: Checking migration '0002_migrate_apitokens.js'... 
+2026-07-22T13:47:01.202Z [debug][Settings Migrator]: Checking migration '0003_emby_media_server_type.js'... 
+2026-07-22T13:47:01.204Z [debug][Settings Migrator]: Checking migration '0004_migrate_region_setting.js'... 
+2026-07-22T13:47:01.204Z [debug][Settings Migrator]: Checking migration '0005_migrate_network_settings.js'... 
+2026-07-22T13:47:01.205Z [debug][Settings Migrator]: Checking migration '0006_remove_lunasea.js'... 
+2026-07-22T13:47:01.205Z [debug][Settings Migrator]: Checking migration '0007_migrate_arr_tags.js'... 
+2026-07-22T13:47:01.207Z [debug][Settings Migrator]: Checking migration '0008_migrate_blacklist_to_blocklist.js'... 
+2026-07-22T13:47:01.214Z [info][Notifications]: Registered notification agents 
+2026-07-22T13:47:01.219Z [info][Server]: Skipping starting the scheduled jobs as we have no Plex/Jellyfin/Emby servers setup yet 
+2026-07-22T13:47:01.364Z [info][Server]: Server ready on port 5055 
+2026-07-22T14:09:47.051Z [info][API]: Sign-in attempt from Jellyfin user with access to the media server; creating initial admin user for Seerr {"ip":"::ffff:192.168.1.4","jellyfinUsername":"default"}
+2026-07-22T14:09:47.127Z [info][Jobs]: Scheduled jobs loaded 
+2026-07-22T14:09:49.228Z [info][Jellyfin Sync]: Scan starting {"sessionId":"5d280346-472e-4ab3-b51a-5603a1e88f84"}
+2026-07-22T14:09:49.237Z [info][Anime-List Sync]: Downloading latest mapping file 
+2026-07-22T14:09:49.682Z [info][Anime-List Sync]: Loading mapping file 
+2026-07-22T14:09:49.921Z [info][Anime-List Sync]: Loaded 10723 AniDB items from mapping file 
+2026-07-22T14:09:49.922Z [info][Jellyfin Sync]: Full Scan Complete 
+2026-07-22T14:09:54.714Z [info][Jellyfin Sync]: Scan starting {"sessionId":"64f6a806-1bbd-4c67-b7b6-600cdf6a1503"}
+2026-07-22T14:09:54.722Z [info][Jellyfin Sync]: Beginning to process library: Movies 
+2026-07-22T14:09:54.763Z [info][Jellyfin Sync]: Beginning to process library: Shows 
+2026-07-22T14:09:54.788Z [info][Jellyfin Sync]: Full Scan Complete 
+2026-07-22T14:10:00.004Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2026-07-22T14:10:00.008Z [info][Jobs]: Starting scheduled job: Jellyfin Recently Added Scan 
+2026-07-22T14:10:00.008Z [info][Jellyfin Sync]: Scan starting {"sessionId":"b4347156-b877-410b-a300-aeae381bd06c"}
+2026-07-22T14:10:00.012Z [info][Jellyfin Sync]: Beginning to process recently added for library: Movies 
+2026-07-22T14:10:00.053Z [info][Jellyfin Sync]: Beginning to process recently added for library: Shows 
+2026-07-22T14:10:00.085Z [info][Jellyfin Sync]: Recently Added Scan Complete 
+2026-07-22T14:11:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2026-07-22T14:12:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2026-07-22T14:13:00.002Z [debug][Jobs]: Starting scheduled job: Download Sync 

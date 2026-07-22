@@ -1,0 +1,11 @@
+2026-07-22 21:46:34|INFO    |root                            |Scheduler will use this timezone: Asia/Kuala_Lumpur|
+2026-07-22 21:46:36|INFO    |root                            |Interactive jobs queue started and waiting for tasks|
+2026-07-22 21:46:36|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://***.***.***.***:6767|
+2026-07-22 21:46:36|INFO    |waitress                        |BAZARR is started and waiting for requests on: http://[::]:6767|
+2026-07-22 22:02:34|INFO    |root                            |BAZARR throttled providers have been reset (only AuthenticationError, ConfigurationError and PaymentRequired).|
+2026-07-22 22:02:34|INFO    |root                            |BAZARR throttled providers have been reset (only AuthenticationError, ConfigurationError and PaymentRequired).|
+2026-07-22 22:02:34|INFO    |root                            |BAZARR throttled providers have been reset (only AuthenticationError, ConfigurationError and PaymentRequired).|
+2026-07-22 22:05:13|INFO    |root                            |BAZARR trying to connect to Radarr SignalR feed...|
+2026-07-22 22:05:13|INFO    |root                            |BAZARR SignalR client for Radarr is connected and waiting for events.|
+2026-07-22 22:06:02|INFO    |root                            |BAZARR trying to connect to Sonarr SignalR feed...|
+2026-07-22 22:06:02|INFO    |root                            |BAZARR SignalR client for Sonarr is connected and waiting for events.|
